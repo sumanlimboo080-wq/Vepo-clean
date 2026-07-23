@@ -1,0 +1,6 @@
+{
+  "name": "VepoClean Home Cleaning Service",
+  "description": "Modern, reliable, and professional home and residential cleaning services in Manhattan, NYC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
